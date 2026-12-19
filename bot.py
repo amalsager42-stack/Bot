@@ -24,9 +24,8 @@ SESSION_ID = os.getenv(
 ALLOWED_USERNAMES = {
     u.strip().lstrip("@").lower()
     for u in [
-        "fgatrgqkbv",
-        "__.theguruuuu_",
-        "_shadowpluses",
+        "itzalone5106",
+        "lz2a6",
     ]
     + [x.strip().lstrip("@").lower() for x in os.getenv("ALLOWED_USERNAMES", "").split(",") if x.strip()]
     if u and u.strip()
@@ -36,7 +35,7 @@ OWNER_USERNAME = os.getenv("OWNER_USERNAME", "itzalone5106").strip().lstrip("@")
 BOT_MENTION_TAG = os.getenv("BOT_MENTION_TAG", "𝐕𝐄𝐄𝐑").strip().lstrip("@").lower()
 
 GC_THREAD_IDS = [
-    "1427275845829051",
+    "1693837055520056",
 ]
 
 # OpenAI Multi-Key Rotation (comma-separated in OPENAI_API_KEYS env or fallback to default key)
