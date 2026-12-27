@@ -16,7 +16,7 @@ from playwright.sync_api import sync_playwright
 # =====================================================================
 SESSION_ID = os.getenv(
     "SESSION_ID",
-    "72519040676%3AYNxBxcN0KZXSSr%3A23%3AAYlYjQABBNNBCIeJUKgJ3nxKhH8HQGMQ-Fl6H0b3cQ",
+    "54849068854%3AhFxgowtc8Bf2w1%3A14%3AAYkXTUFojxVFV603L29lH8a7kqDIKu5Bgey7sQRiXQ",
 ).strip()
 
 # ONLY usernames listed line by line below (without '@', lowercase) can use commands or AI.
@@ -24,7 +24,7 @@ SESSION_ID = os.getenv(
 ALLOWED_USERNAMES = {
     u.strip().lstrip("@").lower()
     for u in [
-        "s4ver_god",
+        "aaat_nnnk",
     ]
     + [x.strip().lstrip("@").lower() for x in os.getenv("ALLOWED_USERNAMES", "").split(",") if x.strip()]
     if u and u.strip()
@@ -34,7 +34,7 @@ OWNER_USERNAME = os.getenv("OWNER_USERNAME", "itzalone5106").strip().lstrip("@")
 BOT_MENTION_TAG = os.getenv("BOT_MENTION_TAG", "𝐕𝐄𝐄𝐑").strip().lstrip("@").lower()
 
 GC_THREAD_IDS = [
-    "1693837055520056",
+    "2519376868553323",
 ]
 
 # OpenAI Multi-Key Rotation (comma-separated in OPENAI_API_KEYS env or fallback to default key)
