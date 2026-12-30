@@ -12,7 +12,7 @@ const gTTS = require("gtts");
 // ---------- CONFIG ----------
 const STATE_FILE = "state.json";
 const TOKENS_FILE = "tokens.txt"; // put your tokens here, one per line; keep this file private
-const MAX_BOTS = 20; // will load at most 20 tokens
+const MAX_BOTS = 30; // will load at most 20 tokens
 
 let chatState = fs.existsSync(STATE_FILE)
   ? JSON.parse(fs.readFileSync(STATE_FILE))
