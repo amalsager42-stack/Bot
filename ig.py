@@ -26,7 +26,6 @@ STOP_EXCEPTIONS = (PleaseWaitFewMinutes, FeedbackRequired, LoginRequired)
 HOST = '0.0.0.0'
 PORT = int(os.environ.get('PORT', 8765))
 PANEL_PASSWORD = 'Abhipapa'
-IGV3'
 SAAVN_API_BASE = 'https://newsvaan-1.onrender.com'
 XYT_API_BASE = 'https://𝐕𝐄𝐄𝐑
 api.up.railway.app'
