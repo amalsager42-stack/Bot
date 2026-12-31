@@ -1,0 +1,17 @@
+{
+  "services": [
+    {
+      "type": "web",
+      "name": "xns-ig-panel",
+      "runtime": "python",
+      "buildCommand": "pip install -r requirements.txt",
+      "startCommand": "python ig.py",
+      "envVars": [
+        {
+          "key": "PORT",
+          "value": "8765"
+        }
+      ]
+    }
+  ]
+}
