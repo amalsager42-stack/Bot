@@ -2,7 +2,7 @@
   "services": [
     {
       "type": "web",
-      "name": "xns-ig-panel",
+      "name": "𝐕𝐄𝐄𝐑-ig-panel",
       "runtime": "python",
       "buildCommand": "pip install -r requirements.txt",
       "startCommand": "python ig.py",
